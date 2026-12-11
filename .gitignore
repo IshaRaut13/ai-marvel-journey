@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Secrets: never commit these
+.env
+.env.local
+.env.*.local
+.env.example
+
+# Vercel local config (created by `vercel link`)
+.vercel
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
